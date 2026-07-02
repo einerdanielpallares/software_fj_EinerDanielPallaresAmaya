@@ -1,0 +1,2 @@
+# El proyecto usa únicamente la biblioteca estándar de Python.
+# No es necesario instalar paquetes con pip.
